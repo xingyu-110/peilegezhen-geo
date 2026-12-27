@@ -1,8 +1,10 @@
 # 自定义域名绑定说明
 
-当前部署地址：https://xingyu-110.github.io/peilegezhen-geo/
+当前部署地址：https://peilegezhen.com/
 
-## 推荐：绑定 `www.peilegezhen.com` 或 `peilegezhen.com`
+> **2026-12-27 晚状态**：已绑定 `peilegezhen.com`（GitHub Pages 自定义域名）；根域 A 记录为 4 个 GitHub Pages IP，`www` CNAME → `xingyu-110.github.io`；HTTPS 已强制，证书覆盖 `peilegezhen.com` 与 `www.peilegezhen.com`（GitHub 自动签发/续期，本次到期 2027-03-27）；`http` 与 `www` 均 301 到 `https://peilegezhen.com/`。DNS 托管阿里云云解析（dns19/dns20.hichina.com）。以下记录留作变更/复核步骤。
+
+## 配置 `www.peilegezhen.com` 或 `peilegezhen.com`
 
 1. 域名 DNS 在阿里云：控制台 → 云解析 DNS → 域名解析 → peilegezhen.com → 解析设置（当前 NS 为 dns19.hichina.com / dns20.hichina.com，根域 A 记录为 47.95.37.173，HTTP 404）。
    - 推荐主域名用裸域 `peilegezhen.com`：删除/替换原 A 记录，添加 4 条 A 记录 `185.199.108.153`、`185.199.109.153`、`185.199.110.153`、`185.199.111.153`；`www` 添加 CNAME 指向 `xingyu-110.github.io`。也可只绑定 `www.peilegezhen.com`（CNAME → xingyu-110.github.io），裸域 301 到 www。

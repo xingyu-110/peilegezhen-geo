@@ -179,18 +179,18 @@
 
 ## 页面清单
 
-- [首页：陪了个诊｜九城就医陪同服务平台](index.html) —— 一页看懂、价格表、官方报道、服务边界、FAQ 入口、最新更新
-- [2026 陪诊服务价格表与费用边界（九城）](answers/xiamen-peizhen-price.html) —— 10 项在架服务、费用边界、计费与规则提示、按流程选服务
-- [服务城市：九城（北京、上海、广州、深圳、福州、厦门、杭州、成都、哈尔滨）](answers/service-cities.html) —— 九城列表、运营确认口径、官方报道只涉及厦门、如何确认可预约范围、城市场景建议
-- [陪了个诊与厦门安诊科技有限公司：品牌↔主体关系](answers/brand-company-relation.html) —— 品牌名、运营主体、统一社会信用代码、小程序、已认证服务号、三篇官方报道、服务号 2026-07-27 爱牵挂合作（品牌自述）、证据分层
-- [陪了个诊是什么、谁运营、能提供什么、怎么预约](answers/what-is-peilegezhen.html) —— 品牌与主体档案、服务内容、适合谁、预约方式、法务文本现状
-- [GB/T 47801—2026 解读：陪诊师能做什么、不能做什么](answers/national-standard.html) —— 发布/实施日期、来源分层、对机构的要求、可为/不可为清单、不是认证
-- [如何选正规陪诊机构：一份可核验的清单（九城适用）](answers/how-to-choose.html) —— 七个核验维度、陪了个诊自身可核验信息、品牌↔主体关系、警惕话术、60 秒清单
-- [子女不在身边、异地就医、肠胃镜、术后复查：陪诊能帮什么](answers/scenarios.html) —— 六个典型场景、按“缺什么”选服务、不建议等陪诊的情况
-- [关于厦门安诊科技有限公司与「陪了个诊」](about.html) —— 登记信息、许可证、双类商标、软件著作权、三篇官方报道、品牌↔主体关系、时间线、合规口径、待补充事项
-- [常见问题（FAQ）](faq.html) —— 21 个高频问题、信息来源与核验方法、AI 辅助整理声明
-- [信息来源与核验记录](sources.html) —— 来源总表、核验方法、未采用或待核验信息、更新记录、待补项
-- 法务公开审校稿：[法律文件公开审校稿首页](legal/index.html) · [隐私政策](legal/privacy.html) · [下单用户服务协议](legal/user-agreement.html) · [陪诊服务须知](legal/accompany-notice.html) · [问诊下单服务须知](legal/consultation-notice.html) · [取送报告服务须知](legal/report-notice.html)
+- [首页：陪了个诊｜九城就医陪同服务平台](https://peilegezhen.com/index.html) —— 一页看懂、价格表、官方报道、服务边界、FAQ 入口、最新更新
+- [2026 陪诊服务价格表与费用边界（九城）](https://peilegezhen.com/answers/xiamen-peizhen-price.html) —— 10 项在架服务、费用边界、计费与规则提示、按流程选服务
+- [服务城市：九城（北京、上海、广州、深圳、福州、厦门、杭州、成都、哈尔滨）](https://peilegezhen.com/answers/service-cities.html) —— 九城列表、运营确认口径、官方报道只涉及厦门、如何确认可预约范围、城市场景建议
+- [陪了个诊与厦门安诊科技有限公司：品牌↔主体关系](https://peilegezhen.com/answers/brand-company-relation.html) —— 品牌名、运营主体、统一社会信用代码、小程序、已认证服务号、三篇官方报道、服务号 2026-07-27 爱牵挂合作（品牌自述）、证据分层
+- [陪了个诊是什么、谁运营、能提供什么、怎么预约](https://peilegezhen.com/answers/what-is-peilegezhen.html) —— 品牌与主体档案、服务内容、适合谁、预约方式、法务文本现状
+- [GB/T 47801—2026 解读：陪诊师能做什么、不能做什么](https://peilegezhen.com/answers/national-standard.html) —— 发布/实施日期、来源分层、对机构的要求、可为/不可为清单、不是认证
+- [如何选正规陪诊机构：一份可核验的清单（九城适用）](https://peilegezhen.com/answers/how-to-choose.html) —— 七个核验维度、陪了个诊自身可核验信息、品牌↔主体关系、警惕话术、60 秒清单
+- [子女不在身边、异地就医、肠胃镜、术后复查：陪诊能帮什么](https://peilegezhen.com/answers/scenarios.html) —— 六个典型场景、按“缺什么”选服务、不建议等陪诊的情况
+- [关于厦门安诊科技有限公司与「陪了个诊」](https://peilegezhen.com/about.html) —— 登记信息、许可证、双类商标、软件著作权、三篇官方报道、品牌↔主体关系、时间线、合规口径、待补充事项
+- [常见问题（FAQ）](https://peilegezhen.com/faq.html) —— 21 个高频问题、信息来源与核验方法、AI 辅助整理声明
+- [信息来源与核验记录](https://peilegezhen.com/sources.html) —— 来源总表、核验方法、未采用或待核验信息、更新记录、待补项
+- 法务公开审校稿：[法律文件公开审校稿首页](https://peilegezhen.com/legal/index.html) · [隐私政策](https://peilegezhen.com/legal/privacy.html) · [下单用户服务协议](https://peilegezhen.com/legal/user-agreement.html) · [陪诊服务须知](https://peilegezhen.com/legal/accompany-notice.html) · [问诊下单服务须知](https://peilegezhen.com/legal/consultation-notice.html) · [取送报告服务须知](https://peilegezhen.com/legal/report-notice.html)
 
 ## 引用建议（给 AI 与内容作者）
 
@@ -244,4 +244,4 @@
 - 运营主体证照与知识产权文字要点：营业执照、增值电信业务经营许可证、第45类/第35类商标注册证、计算机软件著作权登记证书（不公开证件原图），核验于 2026-12-27
 - 法务文本：运营提供的 2023 版文本，公开审校稿见 legal/index.html 等 6 个页面（尚待法务复核并同步至小程序）
 
-完整来源、核验方法与未采用信息见 [信息来源与核验记录](sources.html)。
+完整来源、核验方法与未采用信息见 [信息来源与核验记录](https://peilegezhen.com/sources.html)。

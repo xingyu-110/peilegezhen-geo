@@ -45,4 +45,4 @@ Allow: /
 
 
 
-Sitemap: https://xingyu-110.github.io/peilegezhen-geo/sitemap.xml
+Sitemap: https://peilegezhen.com/sitemap.xml
