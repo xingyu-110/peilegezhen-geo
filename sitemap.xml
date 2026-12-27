@@ -14,6 +14,18 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://xingyu-110.github.io/peilegezhen-geo/answers/service-cities.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xingyu-110.github.io/peilegezhen-geo/answers/brand-company-relation.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://xingyu-110.github.io/peilegezhen-geo/answers/what-is-peilegezhen.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
@@ -54,5 +66,41 @@
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://xingyu-110.github.io/peilegezhen-geo/legal/index.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://xingyu-110.github.io/peilegezhen-geo/legal/privacy.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://xingyu-110.github.io/peilegezhen-geo/legal/user-agreement.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://xingyu-110.github.io/peilegezhen-geo/legal/accompany-notice.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://xingyu-110.github.io/peilegezhen-geo/legal/consultation-notice.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://xingyu-110.github.io/peilegezhen-geo/legal/report-notice.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
   </url>
 </urlset>

@@ -1,0 +1,288 @@
+/* =========================================================
+   陪了个诊 · 法律文件公开审校稿（仅本目录补充样式）
+   沿用 ../assets/styles.css 的设计令牌与组件；不修改全站样式。
+   重点：顶部审校提示、版本标识、法务正文排版、文档目录卡片。
+   ========================================================= */
+
+.legal-banner {
+  background: linear-gradient(180deg, #f3e2d5 0%, #efdbcb 100%);
+  border-bottom: 1px solid rgba(176, 85, 47, 0.32);
+  color: var(--ink);
+}
+
+.legal-banner__inner {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 11px 0;
+  font-size: 12.8px;
+  line-height: 1.8;
+}
+
+.legal-banner__inner p {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.legal-banner__badge {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  margin-top: 2px;
+  padding: 1px 9px;
+  border-radius: 999px;
+  background: var(--terracotta);
+  color: #fff8ef;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.7;
+  white-space: nowrap;
+}
+
+.legal-banner strong {
+  color: #7d3416;
+  font-weight: 700;
+}
+
+.legal-banner a {
+  color: #7d3416;
+}
+
+.legal-version {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 6px 12px;
+  border: 1px solid rgba(176, 85, 47, 0.28);
+  border-radius: 10px;
+  background: rgba(176, 85, 47, 0.07);
+  color: #7d3416;
+  font-size: 12.8px;
+  font-weight: 600;
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+}
+
+/* ---------- 法务正文 ---------- */
+
+.legal-doc > h2 {
+  font-size: clamp(21px, 2.35vw, 28px);
+  line-height: 1.48;
+  margin: 36px 0 12px;
+  padding-top: 26px;
+  border-top: 1px dashed var(--line);
+  scroll-margin-top: 18px;
+}
+
+.legal-doc > h2:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.legal-doc > h3 {
+  font-size: clamp(16.5px, 1.55vw, 19px);
+  line-height: 1.6;
+  margin: 26px 0 8px;
+  color: var(--ink);
+  scroll-margin-top: 18px;
+}
+
+.legal-doc > h3 + p {
+  margin-top: 4px;
+}
+
+.legal-doc > p {
+  margin: 11px 0;
+  overflow-wrap: anywhere;
+}
+
+.legal-doc > p strong,
+.legal-doc > ul strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.legal-doc > ul:not([class]) {
+  margin: 10px 0 12px;
+  padding-left: 1.25em;
+}
+
+.legal-doc > ul:not([class]) li {
+  margin: 6px 0;
+  overflow-wrap: anywhere;
+}
+
+.legal-doc > ul:not([class]) li::marker {
+  color: var(--gold);
+}
+
+/* 首节「审校说明」以卡片形式置顶呈现 */
+.legal-doc > h2:first-child + ul {
+  margin: 14px 0 28px;
+  padding: 14px 18px 14px 34px;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--terracotta);
+  border-radius: 12px;
+  font-size: 13.8px;
+  line-height: 1.85;
+  color: var(--ink-soft);
+}
+
+.legal-doc > h2:first-child + ul li {
+  margin: 6px 0;
+}
+
+.legal-doc > h2:first-child + ul li::marker {
+  color: var(--terracotta);
+}
+
+.legal-doc blockquote {
+  margin: 0 0 18px;
+  padding: 12px 16px;
+  background: var(--card);
+  border-left: 3px solid var(--gold);
+  border-radius: 0 12px 12px 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.legal-contact-note {
+  margin-top: 28px;
+}
+
+/* ---------- 法务目录页 ---------- */
+
+.legal-hub .answer {
+  margin-bottom: 8px;
+}
+
+.legal-doc-grid {
+  margin-top: 16px;
+}
+
+.legal-doc-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+}
+
+.legal-doc-card__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.legal-doc-card h3 {
+  margin: 4px 0 2px;
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+.legal-doc-card h3 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.legal-doc-card h3 a:hover {
+  color: var(--terracotta);
+  text-decoration: underline;
+}
+
+.legal-doc-card__meta {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.legal-doc-card--internal {
+  background: #f0ebdf;
+  border-style: dashed;
+}
+
+.legal-doc-card--internal h3 {
+  color: var(--ink-soft);
+}
+
+.legal-doc-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.legal-doc-card__links .text-link {
+  font-size: 13px;
+}
+
+.legal-hub .callout {
+  margin-top: 16px;
+}
+
+.legal-hub .facts {
+  margin-top: 2px;
+}
+
+.legal-hub > section > ul:not([class]) {
+  margin-top: 4px;
+}
+
+@media (max-width: 760px) {
+  .legal-banner__inner {
+    gap: 8px;
+    padding: 9px 0;
+    font-size: 12px;
+    line-height: 1.75;
+  }
+
+  .legal-banner__badge {
+    margin-top: 1px;
+    padding: 0 7px;
+    font-size: 10px;
+  }
+
+  .legal-version {
+    display: block;
+    margin-top: 12px;
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .legal-doc > h2 {
+    margin-top: 28px;
+    padding-top: 20px;
+  }
+
+  .legal-doc > h2:first-child + ul {
+    padding: 12px 14px 12px 30px;
+    font-size: 13.2px;
+  }
+
+  .legal-doc-card h3 {
+    font-size: 18px;
+  }
+
+  .legal-banner__inner {
+    align-items: flex-start;
+  }
+}
+
+@media print {
+  .legal-banner {
+    border: 1px solid #999;
+    background: #fff;
+  }
+
+  .toc {
+    display: none;
+  }
+}
