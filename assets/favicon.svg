@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="陪了个诊">
+  <rect width="64" height="64" rx="16" fill="#13463d"/>
+  <path d="M15 43c4-12 12-19.6 24-20.6 6-.5 10 2 11 7" fill="none" stroke="#f3ead7" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M15 43c3.6 2.6 7.6 3.4 12 2.4" fill="none" stroke="#d8b678" stroke-width="4.2" stroke-linecap="round"/>
+  <circle cx="20" cy="21" r="6" fill="#d8b678"/>
+  <circle cx="45" cy="36" r="4.8" fill="#f3ead7"/>
+  <path d="M15 54h34" stroke="#f3ead7" stroke-width="1.6" stroke-linecap="round" opacity="0.38"/>
+</svg>

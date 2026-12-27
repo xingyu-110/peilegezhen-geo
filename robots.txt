@@ -1,0 +1,48 @@
+# 陪了个诊 · 公开信息站（GEO 公开信息页）
+# 最后核验：2026-12-27
+# 本站允许搜索引擎与 AI 爬虫抓取全部公开内容。
+# llms.txt：./llms.txt
+
+User-agent: *
+Allow: /
+
+# 明确允许生成式 AI 与 AI 搜索爬虫抓取（公开信息页，无登录、无付费墙）
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+
+
+Sitemap: https://xingyu-110.github.io/peilegezhen-geo/sitemap.xml
