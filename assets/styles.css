@@ -220,7 +220,10 @@ code,
   width: 44px;
   height: 44px;
   display: block;
+  flex: 0 0 auto;
+  object-fit: cover;
   border-radius: 13px;
+  background: #1498a8;
   box-shadow: 0 10px 20px -14px rgba(16, 47, 41, 0.7);
 }
 
